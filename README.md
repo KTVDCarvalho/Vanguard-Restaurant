@@ -8,7 +8,7 @@
 
 A modern, responsive restaurant website built with React, showcasing a fine dining establishment with an elegant design and comprehensive functionality for menu browsing, reservations, and group bookings.
 
-**[Live Demo](#)** | **[Documentation](#documentation)** | **[Quick Start](#quick-start)**
+**[Live Demo](#)** | **[Minha Jornada de Desenvolvimento](./documentation.pdf)** | **[Quick Start](#quick-start)**
 
 ---
 
