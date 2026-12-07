@@ -33,7 +33,7 @@ function App() {
 
       <main className="page-container">
         <Suspense fallback={<div className="loading-state">Loading page...</div>}>
-          {page === 'home' && <Home />}
+          {page === 'home' && <Home onNavigate={setPage} />}
           {page === 'menu' && <MenuPage />}
           {page === 'specials' && <SpecialsPage />}
           {page === 'groups' && <GroupMenuPage onNavigate={setPage} />}

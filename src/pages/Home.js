@@ -38,17 +38,29 @@ const introItems = [
   },
 ];
 
-export function Home() {
+export function Home({ onNavigate }) {
   return (
     <section className="page-section home-page">
       <div className="hero">
         <div className="hero-copy">
-          <span className="eyebrow">Welcome to Vanguard Restaurant</span>
-          <h1>Contemporary flavors, elegant atmosphere</h1>
+          <span className="eyebrow">Lisbon · Contemporary dining</span>
+          <h1>Flavors worth gathering for.</h1>
           <p>
-            Discover a restaurant that offers a creative menu, exclusive specialties,
-            and an experience designed for groups and reservations.
+            Seasonal ingredients, generous hospitality and a table for every kind of occasion.
           </p>
+          <div className="hero-actions">
+            <button type="button" className="button button-primary" onClick={() => onNavigate('reservations')}>
+              Reserve a table
+            </button>
+            <button type="button" className="button button-secondary" onClick={() => onNavigate('menu')}>
+              Explore the menu
+            </button>
+          </div>
+          <div className="hero-stats" aria-label="Restaurant highlights">
+            <div className="hero-stat"><strong>12+</strong><span>signature dishes</span></div>
+            <div className="hero-stat"><strong>Tue–Sun</strong><span>open for dinner</span></div>
+            <div className="hero-stat"><strong>Lisbon</strong><span>world flavors</span></div>
+          </div>
         </div>
       </div>
 

@@ -12,7 +12,9 @@ const menuItems = [
 export function Navigation({ page, onNavigate }) {
   return (
     <header className="site-header">
-      <div className="brand" onClick={() => onNavigate('home')}>
+      <div className="brand" role="button" tabIndex="0" onClick={() => onNavigate('home')} onKeyDown={(event) => {
+        if (event.key === 'Enter' || event.key === ' ') onNavigate('home');
+      }}>
         Vanguard Restaurant
       </div>
       <nav className="main-nav" aria-label="Main navigation">
